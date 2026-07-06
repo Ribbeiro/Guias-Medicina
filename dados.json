@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "data": "29 de Junho de 2026",
+    "tipo": "Revisão",
+    "titulo": "Dispneia no Pronto-Socorro",
+    "subtitulo": "Abordagem sistemática do paciente com falta de ar aguda",
+    "topicos": [
+      "Principais etiologias e classificação temporal",
+      "Insuficiência respiratória aguda: definição e tipos",
+      "Triagem e indicação de intubação",
+      "Oxigenoterapia e suporte não invasivo",
+      "Algoritmo diagnóstico",
+      "Armadilhas comuns"
+    ],
+    "duracao": "27 min",
+    "status": "não visto",
+    "tags": ["emergência", "pneumologia", "pronto-socorro"],
+    "destaque": true,
+    "conteudo": "<p>A dispneia aguda é um dos motivos de consulta mais frequentes em serviços de emergência e exige raciocínio rápido, já que pode representar desde uma crise de ansiedade até um tromboembolismo pulmonar maciço.</p><p>A primeira pergunta a responder à beira-leito não é <strong>qual é o diagnóstico</strong>, e sim <strong>o paciente precisa de suporte ventilatório agora?</strong> Sinais de alarme incluem uso de musculatura acessória, incapacidade de completar frases, cianose, rebaixamento do nível de consciência e saturação persistentemente baixa apesar de oxigênio suplementar.</p><p>Classificar a dispneia por tempo de instalação ajuda a estreitar o diagnóstico diferencial: quadros de minutos a horas sugerem pneumotórax, embolia pulmonar, edema agudo de pulmão ou broncoespasmo grave; quadros de dias sugerem pneumonia ou insuficiência cardíaca descompensada; quadros crônicos agudizados remetem a DPOC ou fibrose pulmonar.</p><div class='ad-placeholder'>Anúncio</div><p>Exames complementares devem ser guiados pela hipótese clínica, não solicitados em bloco. Gasometria arterial avalia troca gasosa e equilíbrio ácido-base; ECG rastreia causas cardíacas e sinais indiretos de sobrecarga de câmaras direitas; radiografia de tórax é rápida e barata para triagem inicial.</p><p>Uma armadilha frequente é atribuir a dispneia à ansiedade sem excluir causas orgânicas graves, especialmente em pacientes jovens com embolia pulmonar, cujo quadro pode ser sutil e intermitente.</p><div class='ad-placeholder'>Anúncio</div>"
+  },
+  {
+    "id": 2,
+    "data": "24 de Junho de 2026",
+    "tipo": "Guia Prático",
+    "titulo": "Interpretação de ECG Passo a Passo",
+    "subtitulo": "Um roteiro sistemático para não esquecer nenhuma etapa",
+    "topicos": [
+      "Ritmo e frequência cardíaca",
+      "Eixo elétrico",
+      "Intervalos: PR, QRS e QT",
+      "Alterações de onda P e complexo QRS",
+      "Segmento ST e onda T",
+      "Principais síndromes eletrocardiográficas"
+    ],
+    "duracao": "34 min",
+    "status": "não visto",
+    "tags": ["cardiologia", "eletrocardiograma", "propedêutica"],
+    "destaque": true,
+    "conteudo": "<p>Ler um ECG sem um roteiro fixo é a receita para perder achados sutis. A sequência sugerida aqui funciona para qualquer traçado, do mais simples ao mais complexo.</p><p>Comece sempre pelo ritmo: o QRS é regular? Existe onda P antes de cada QRS e ela é seguida de um QRS correspondente? Isso já separa ritmo sinusal de arritmias como fibrilação atrial.</p><p>Em seguida, calcule a frequência cardíaca e estime o eixo elétrico usando as derivações DI e aVF. Um eixo desviado pode indicar sobrecarga ventricular, bloqueio de ramo ou infarto prévio.</p><div class='ad-placeholder'>Anúncio</div><p>Os intervalos PR, QRS e QT contam histórias diferentes: PR prolongado sugere bloqueio atrioventricular, QRS alargado sugere bloqueio de ramo ou origem ventricular do batimento, e QT prolongado aumenta o risco de arritmias malignas como torsades de pointes.</p><p>Por fim, avalie o segmento ST e a onda T em busca de supra ou infradesnivelamento, que são a base do diagnóstico de síndromes coronarianas agudas.</p><div class='ad-placeholder'>Anúncio</div>"
+  },
+  {
+    "id": 3,
+    "data": "18 de Junho de 2026",
+    "tipo": "Revisão",
+    "titulo": "Antibioticoterapia Empírica em Infecções Comuns",
+    "subtitulo": "Quando e como iniciar tratamento antes do resultado da cultura",
+    "topicos": [
+      "Princípios da terapia empírica",
+      "Pneumonia adquirida na comunidade",
+      "Infecção urinária não complicada",
+      "Celulite e infecções de pele",
+      "Quando escalonar ou descalonar"
+    ],
+    "duracao": "22 min",
+    "status": "visto",
+    "tags": ["infectologia", "farmacologia", "clínica médica"],
+    "destaque": false,
+    "conteudo": "<p>A antibioticoterapia empírica é iniciada com base na probabilidade dos agentes mais prováveis para um determinado quadro clínico e local de infecção, sem esperar o resultado de culturas, que podem levar dias.</p><p>O raciocínio parte de três perguntas: qual é o foco provável da infecção, quais os patógenos mais comuns nesse foco e quais fatores do paciente (comorbidades, uso recente de antibióticos, gravidade) modificam essa escolha.</p><p>Na pneumonia adquirida na comunidade em paciente hígido, os agentes mais prováveis são Streptococcus pneumoniae e patógenos atípicos, o que orienta o esquema inicial.</p><div class='ad-placeholder'>Anúncio</div><p>Já na infecção urinária não complicada em mulheres jovens, a Escherichia coli responde pela maioria dos casos, permitindo esquemas mais curtos e dirigidos.</p><p>Reavaliar o esquema em 48 a 72 horas, com base na evolução clínica e no resultado das culturas, é o que permite descalonar para um espectro mais estreito ou trocar o antibiótico quando necessário.</p><div class='ad-placeholder'>Anúncio</div>"
+  },
+  {
+    "id": 4,
+    "data": "10 de Junho de 2026",
+    "tipo": "Guia Prático",
+    "titulo": "Gasometria Arterial Descomplicada",
+    "subtitulo": "Um método em 5 passos para nunca mais travar na interpretação",
+    "topicos": [
+      "Avaliando o pH",
+      "Distúrbio primário: respiratório ou metabólico",
+      "Cálculo da compensação esperada",
+      "Ânion gap e seu uso",
+      "Casos mistos"
+    ],
+    "duracao": "19 min",
+    "status": "não visto",
+    "tags": ["gasometria", "medicina interna", "equilíbrio ácido-base"],
+    "destaque": true,
+    "conteudo": "<p>A gasometria arterial costuma assustar por parecer exigir memorização de fórmulas, mas um método em etapas fixas resolve a maior parte dos casos.</p><p>O primeiro passo é sempre olhar o pH: valores abaixo de 7,35 indicam acidemia, acima de 7,45 indicam alcalemia. Isso já direciona a leitura dos próximos parâmetros.</p><p>Em seguida, compare PaCO2 e bicarbonato para identificar se o distúrbio primário é respiratório ou metabólico, observando qual dos dois se moveu na direção que explica o pH.</p><div class='ad-placeholder'>Anúncio</div><p>Calcular a compensação esperada evita o erro de assumir que todo distúrbio é simples: quando a compensação medida diverge muito da esperada, há um segundo distúrbio associado.</p><p>Por fim, o ânion gap ajuda a diferenciar as causas de acidose metabólica, sendo essencial para não confundir cetoacidose diabética com acidose hiperclorêmica, por exemplo.</p><div class='ad-placeholder'>Anúncio</div>"
+  },
+  {
+    "id": 5,
+    "data": "3 de Junho de 2026",
+    "tipo": "Caso Clínico",
+    "titulo": "Febre no Pós-Operatório",
+    "subtitulo": "Caso Clínico #45: raciocínio pelos 5 Ws",
+    "topicos": [
+      "Cronologia da febre pós-operatória",
+      "Wind: complicações pulmonares",
+      "Water: infecção urinária",
+      "Wound: infecção de sítio cirúrgico",
+      "Walking e Wonder drugs"
+    ],
+    "duracao": "15 min",
+    "status": "não visto",
+    "tags": ["cirurgia", "caso clínico", "infectologia"],
+    "destaque": false,
+    "conteudo": "<p>Paciente de 58 anos, no terceiro dia de pós-operatório de colecistectomia, evolui com febre de 38,7°C. A regra mnemônica dos <strong>5 Ws</strong> ajuda a organizar o raciocínio conforme o tempo decorrido da cirurgia.</p><p>Nas primeiras 48 horas, complicações pulmonares (Wind) como atelectasia são as causas mais comuns. Entre o segundo e o terceiro dia, infecção urinária associada a sondagem vesical (Water) entra no diferencial.</p><p>A partir do quinto dia, infecção de sítio cirúrgico (Wound) torna-se mais provável, exigindo inspeção cuidadosa da ferida operatória.</p><div class='ad-placeholder'>Anúncio</div><p>Tromboembolismo venoso (Walking, relacionado à mobilização) e febre medicamentosa (Wonder drugs) completam o quadro, geralmente entre o quinto e o sétimo dia.</p><p>No caso descrito, a ausculta pulmonar revelou redução de murmúrio vesicular em base direita, compatível com atelectasia, confirmada por radiografia de tórax.</p><div class='ad-placeholder'>Anúncio</div>"
+  },
+  {
+    "id": 6,
+    "data": "28 de Maio de 2026",
+    "tipo": "Revisão",
+    "titulo": "Manejo Inicial do AVC Isquêmico",
+    "subtitulo": "Janela terapêutica e critérios para trombólise",
+    "topicos": [
+      "Reconhecimento rápido: escala pré-hospitalar",
+      "Janela para trombólise e trombectomia",
+      "Contraindicações ao rtPA",
+      "Controle pressórico na fase aguda",
+      "Prevenção secundária"
+    ],
+    "duracao": "24 min",
+    "status": "não visto",
+    "tags": ["neurologia", "emergência", "avc"],
+    "destaque": false,
+    "conteudo": "<p>Tempo é cérebro: cada minuto sem tratamento em um AVC isquêmico representa perda estimada de milhões de neurônios, o que torna o reconhecimento precoce essencial.</p><p>Escalas pré-hospitalares simples, como observar assimetria facial, queda de um braço e alteração de fala, permitem suspeita rápida mesmo fora do ambiente hospitalar.</p><p>A trombólise endovenosa tem janela de até 4,5 horas do início dos sintomas na maioria dos protocolos, enquanto a trombectomia mecânica pode ser considerada em janelas mais amplas em casos selecionados.</p><div class='ad-placeholder'>Anúncio</div><p>Antes de indicar rtPA, é obrigatório excluir contraindicações como sangramento ativo, cirurgia recente de grande porte e uso de anticoagulantes fora de faixa terapêutica segura.</p><p>Diferente de outras emergências, a pressão arterial não deve ser baixada agressivamente na fase aguda, exceto em limiares específicos definidos por protocolo, para não comprometer a perfusão da penumbra isquêmica.</p><div class='ad-placeholder'>Anúncio</div>"
+  },
+    {
+    "id": 7,
+    "data": "6 de Julho de 2026",
+    "tipo": "Guia Prático",
+    "titulo": "Tromboembolismo Pulmonar (TEP)",
+    "subtitulo": "Destaque de Atualização: As diretrizes mais recentes reforçam a estratificação de risco precoce usando biomarcadores e escores clínicos à beira do leito, além de consolidar o uso dos DOACs (anticoagulantes orais diretos) como primeira linha na ausência de contraindicações.",
+    "topicos": [
+      "1. Avaliação Inicial e Probabilidade Clínica",
+      "2. Estratificação de Risco (Diretriz AHA/ACC 2026)",
+      "3. Manejo Terapêutico e Doses Práticas",
+      "4. Referências e Diretrizes Originais",
+      "5. Calculadoras"
+    ],
+    "duracao": "30 min",
+    "status": "não visto",
+    "tags": ["cardiologia", "emergência", "clínica médica", "medicina interna"],
+    "destaque": true,
+    "conteudo": "<p><strong>Destaque de Atualização:</strong> As diretrizes mais recentes reforçam a estratificação de risco precoce usando biomarcadores e escores clínicos à beira do leito, além de consolidar o uso dos DOACs (anticoagulantes orais diretos) como primeira linha na ausência de contraindicaações.</p><h3>1. Avaliação Inicial e Probabilidade Clínica</h3><p>Diante da suspeita de TEP (dispneia súbita, dor torácica pleurítica, taquicardia, hemoptise), o primeiro passo nunca é pedir exames de imagem direto, mas sim definir a probabilidade clínica.</p><p><strong>Escore de Wells Simplificado</strong> — some 1 ponto para cada critério presente:</p><ul><li>TEP anterior ou TVP</li><li>Frequência Cardíaca > 100 bpm</li><li>Cirurgia ou imobilização recente nos últimos 30 dias</li><li>Sinais clínicos de TVP</li><li>Diagnóstico alternativo menos provável que TEP</li><li>Hemoptise</li><li>Câncer ativo</li></ul><div class='ad-placeholder'>Anúncio</div><p><strong>Interpretação — Escore simplificado:</strong></p><ul><li><strong>0 a 4 pontos:</strong> TEP Improvável → Solicitar D-Dímero. Se negativo, exclui; se positivo, vai para Angio-TC.</li><li><strong>≥ 4 pontos:</strong> TEP Provável → Ir direto para ANGIO-TC de Tórax (não perde tempo pedindo D-Dímero).</li></ul><p><strong>💡 Nota de Plantão (D-Dímero Ajustado pela Idade):</strong> Para pacientes acima de 50 anos, utilize o corte ajustado para evitar falsos positivos: <strong>Corte do D-Dímero = Idade × 10 µg/L</strong>.</p><p>Se o D-Dímero vier negativo, o diagnóstico está excluído. Se vier positivo, deve-se prosseguir para o exame de imagem.</p><h3>2. Estratificação de Risco (Diretriz AHA/ACC 2026)</h3><p>Uma vez confirmado o TEP por imagem, o paciente deve ser classificado nas novas Categorias Clínicas de A a E para definir o local de internação e a agressividade do tratamento.</p><p><strong>Categoria A (Subclínico):</strong> Assintomático e diagnóstico incidental (achado em TC feita por outro motivo). Sem suspeita clínica prévia, sem disfunção de VD ou instabilidade. <strong>Conduta:</strong> Alta segura da Emergência. Não necessita de internação hospitalar.</p><p><strong>Categoria B (Baixo Risco Clínico):</strong> Sintomático, mas com perfil de excelente prognóstico. Baixo escore clínico de gravidade (sPESI = 0, PESI ≤ 85). <strong>Conduta:</strong> Alta hospitalar precoce. Tratamento domiciliar seguro com anticoagulação.</p><p><strong>Categoria C (Risco Clínico Elevado):</strong> Sintomático, com risco aumentado de complicações. Escore clínico elevado (sPESI ≥ 1, PESI > 85). Pode ter disfunção de VD e/ou biomarcadores positivos. <strong>Conduta:</strong> Internação Hospitalar Obrigatória. Monitorização em enfermaria ou unidade semi-intensiva.</p><p><strong>Categoria D (Falência Incipiente):</strong> Estado de pré-falência cardiorrespiratória (instabilidade oculta). Choque Normotensivo (sinais de hipoperfusão tecidual/lactato >2, mas com PA ainda normal) ou desconforto respiratório grave iminente. <strong>Conduta:</strong> Internação em UTI. Anticoagulação imediata. Considerar terapias de reperfusão avançadas (como cateter).</p><p><strong>Categoria E (Falência Cardiorrespiratória):</strong> Falência cardiorrespiratória franca estabelecida. Hipotensão persistente, choque obstrutivo. <strong>Conduta:</strong> Emergência Médica (UTI). Suporte hemodinâmico agressivo + Trombólise Urgente (sistêmica, por cateter ou cirúrgica).</p><div class='ad-placeholder'>Anúncio</div><h3>3. Manejo Terapêutico e Doses Práticas</h3><p><strong>A. Pacientes Categorias A e B (Tratamento Ambulatorial / Alta Precoce):</strong> Indicados para início imediato de anticoagulação oral direta (DOACs), sem necessidade de transição por heparina injetável.</p><ul><li><strong>Rivaroxabana (Xarelto):</strong> 15 mg VO de 12/12h por 21 dias. Após esse período, manutenção com 20 mg VO 1x ao dia (obrigatoriamente com comida).</li><li><strong>Apixabana (Eliquis):</strong> 10 mg VO de 12/12h por 7 dias. Após esse período, manutenção com 5 mg VO de 12/12h.</li></ul><p><strong>B. Paciente Categoria C (Internação em Enfermaria/Semi-Intensiva):</strong> Anticoagulação plena e vigilância clínica rigorosa nas primeiras horas pelo risco de deterioração. Pode-se iniciar diretamente com DOACs (Rivaroxabana ou Apixabana nas doses acima) ou utilizar Heparina de Baixo Peso Molecular (Enoxaparina 1mg/kg SC de 12/12h) durante a fase de observação intra-hospitalar.</p><p><strong>C. Pacientes Categorias D e E (Suporte Avançado e Reperfusão em UTI):</strong></p><ul><li><strong>Categoria D:</strong> Anticoagulação plena de ação rápida (preferencialmente Heparina Não Fracionada EV ou Enoxaparina). Se houver piora clínica ou perfusão inadequada, considerar terapias por cateter (trombectomia mecânica ou trombólise direcionada por cateter).</li><li><strong>Categoria E (Instável / Choque):</strong> Trombólise química imediata com Alteplase (rtPA) 100 mg EV em 2 horas. Em casos de choque refratário ou PCR (Categoria E2), avaliar suporte circulatório mecânico de urgência (como VA-ECMO).</li></ul><h3>4. Referências e Diretrizes Originais</h3><ul><li>Diretriz Europeia de Cardiologia (ESC) para o Manejo do Tromboembolismo Pulmonar Agudo.</li><li>Atualizações da Sociedade Brasileira de Cardiologia (SBC) sobre Tromboembolismo Venoso.</li><li><a href='https://www.medway.com.br/conteudos/escore-de-wells-um-assunto-de-tirar-o-folego/' target='_blank' rel='noopener'>Medway — Escore de Wells</a></li><li><a href='https://www.ahajournals.org/doi/10.1161/CIR.0000000000001415#sec-6-1-2' target='_blank' rel='noopener'>AHA Journals — Diretriz TEP 2026</a></li></ul><h3>5. Calculadoras</h3><ul><li><strong>Escore de Wells:</strong> <a href='https://www.msdmanuals.com/pt/profissional/multimedia/clinical-calculator/probabilidade-de-ep-escore-de-wells' target='_blank' rel='noopener'>MSD Manuals</a></li><li><strong>Escore sPESI:</strong> <a href='https://www.mdcalc.com/calc/1304/pulmonary-embolism-severity-index-pesi' target='_blank' rel='noopener'>MDCalc</a></li></ul><h3>6. Fluxogramas</h3><p>Disponíveis na pasta de materiais complementares.</p><div class='ad-placeholder'>Anúncio</div>"
+    }
+]
